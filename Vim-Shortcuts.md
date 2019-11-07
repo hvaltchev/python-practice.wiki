@@ -1,7 +1,7 @@
 # === VIM ITSELF ===
 ## i - insert before
 ## a - insert after
-## esc - vim mode
+## esc - vim mode<br/>
 
 # === MOVEMENT ===
 ## h - left
@@ -12,7 +12,7 @@
 ## b - move backwards by words
 ## w - move by words (cursor at start)
 ## ctrl+d - move page down
-## ctrl+u - move page up
+## ctrl+u - move page up<br/>
 
 # === Practical shortcuts ===
 ## dd - this deletes a line
@@ -30,7 +30,7 @@
 ## diw - delete word
 ## yiw - yank word (copy word)
 ## I - insert before line
-## A - insert after line
+## A - insert after line<br/>
 
 # === Fancy Stuff ===
 ## r - replace
